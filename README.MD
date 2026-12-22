@@ -3,6 +3,7 @@
 ![Python](https://img.shields.io/badge/Python-3.11+-blue.svg)
 ![Streamlit](https://img.shields.io/badge/Streamlit-1.35+-FF4B4B.svg)
 ![LangGraph](https://img.shields.io/badge/LangGraph-0.2+-orange.svg)
+[![Live Pitch Deck](https://img.shields.io/badge/Live_Pitch_Deck-GitHub_Pages-181717.svg?logo=github)](https://ferdinandoconte.github.io/Socrates-GDG-Hackathon-2026/pitch/index.html)
 ![License](https://img.shields.io/badge/License-MIT-green.svg)
 
 > Developed and presented at **GDG Hackathon 2026**
